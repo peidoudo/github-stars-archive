@@ -1,0 +1,4 @@
+.DS_Store
+.pycache/
+stars/data/
+__pycache__/
